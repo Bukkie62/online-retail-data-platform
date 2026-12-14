@@ -1,0 +1,4 @@
+payment_status,description
+success,Payment completed successfully
+pending,Payment awaiting confirmation
+failed,Payment was unsuccessful
